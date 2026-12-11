@@ -99,6 +99,8 @@ rawdir/Sample_<Library>_<mode>_<FCID>/Sample_<Library>_<mode>_<FCID>_R2.fastq.gz
 | `percent_mt_max` | `10` | Maximum mitochondrial read percentage per cell | As needed |
 | `workdir`, `manifest`, `tools`, `cluster` | `WORKDIR/...`, `PIPELINE_HOME/...` | Work folder and launcher/repository paths (filled by `init`) | No |
 
+To build a custom Cell Ranger GEX reference, follow the 10X Genomics [instructions](https://www.10xgenomics.com/support/software/cell-ranger/latest/tutorials/cr-tutorial-mr#add-marker-gene). Briefly, append the standard reference `refdata-gex-GRCh38-2024-A` with the custom sequence (fasta and gtf) and index the reference using `cellranger mkref`. 
+
 ## Outputs
 
 All paths are relative to the work folder.
