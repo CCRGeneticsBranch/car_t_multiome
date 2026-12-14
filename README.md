@@ -140,3 +140,7 @@ The pipeline version is in [VERSION](VERSION) and changes are listed in [CHANGEL
 ## Contact
 
 Erica Pehrsson, Genetics Branch, Center for Cancer Research, National Cancer Institute. Please report problems through GitHub issues.
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/447297455.svg)](https://doi.org/10.5281/zenodo.25200479)
